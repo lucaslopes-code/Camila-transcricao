@@ -1,0 +1,10 @@
+# Ambiente Python
+Transcricoes Kiwify/.venv/
+**/__pycache__/
+*.pyc
+
+# Credenciais / segredos
+Transcricoes Kiwify/token.txt
+
+# Config local de ferramentas
+.claude/
